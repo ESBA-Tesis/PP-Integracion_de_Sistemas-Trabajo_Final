@@ -1,7 +1,7 @@
 <?php
 // --- Config ---
-define('DB_HOST', '127.0.0.1');   // mejor que 'localhost'
-define('DB_PORT', 3308);          // tu MySQL de XAMPP
+//fine('DB_HOST', '127.0.0.1');   // mejor que 'localhost'
+define('DB_PORT', 3306);          // tu MySQL de XAMPP
 define('DB_NAME', 'damsmsdb');
 define('DB_USER', 'root');
 define('DB_PASS', '');            // sin contraseña en XAMPP
